@@ -1,0 +1,17 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+
+# macOS
+.DS_Store
+
+# RVO2 build outputs (rebuilt by pip install)
+Python-RVO2/build/
+Python-RVO2/dist/
+Python-RVO2/*.egg-info/
+Python-RVO2/src/rvo2.cpp
+
+# generated outputs
+results/
+visualizations/

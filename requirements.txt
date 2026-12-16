@@ -1,0 +1,11 @@
+# Python 3.10. Versions tested on macOS (Apple Silicon), CPU only.
+numpy==1.26.4      # gym 0.26 breaks on numpy 2
+gym==0.26.2
+torch==2.14.1
+pandas==2.3.3
+matplotlib==3.10.9
+imageio==2.38.0
+
+# build tools for Python-RVO2 (installed separately, see README)
+cython==3.3.2
+cmake==4.5.1
